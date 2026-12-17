@@ -1,6 +1,20 @@
 # Claude Code Vorlagen (Deutsch): CLAUDE.md, Sicherheits-Hooks und Review-Skill
 
-Erprobte Startvorlagen für [Claude Code](https://docs.anthropic.com/en/docs/claude-code), auf Deutsch kommentiert. Kopieren, anpassen, loslegen.
+Hier finden Sie deutsch kommentierte Projektdateien für [Claude Code](https://docs.anthropic.com/en/docs/claude-code).
+
+![Bash-Hook mit den Schutzregeln im GitHub-Quelltext](vorschau.png)
+
+## Wie viel Einrichtungszeit spare ich?
+
+| Aufgabe | Freies Repository | [Kaufpaket für 24 €](https://vorlagen.soergel-design.de/claude-code-kit/) |
+| --- | --- | --- |
+| Start | Globale Regeln, Berechtigungen, zwei Hooks und Review-Skill | Zusätzlich Projektregeln, MCP-Vorlage und Statuszeile |
+| Eigene Erweiterungen | Commit- und Fehlersuche-Skill sowie zwei Subagenten selbst schreiben | Beide Skills und beide Subagenten an das Projekt anpassen |
+| Zeitbeispiel | Je 20 Minuten zum Schreiben der vier Erweiterungen ergeben 80 Minuten. | Bei je 5 Minuten zum Anpassen brauchen Sie 20 Minuten und sparen 60 Minuten. |
+
+Die Zeiten sind Rechenbeispiele ohne Vergleichsmessung. Die Rechnung betrifft nur die vier Erweiterungen. Die Anleitung sieht für die gesamte Einrichtung des Kits rund eine Stunde vor.
+
+## Dateien im Repository
 
 | Datei | Wohin | Was sie tut |
 |---|---|---|
